@@ -47,10 +47,7 @@ html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__
 }
 html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn,
 html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:visited,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:hover,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:visited,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:hover {
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:hover {
   width: 100%;
   min-width: 0;
   min-height: 44px;
@@ -68,40 +65,28 @@ html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__
 html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   column-gap: 1rem;
   row-gap: 0.25rem;
 }
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  gap: 0.5rem;
-}
 @media (hover: hover) {
-  html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:hover,
-  html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:hover {
+  html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:hover {
     background: none !important;
     color: var(--sumi-accent) !important;
     border-color: var(--sumi-accent) !important;
     text-decoration: none !important;
   }
   html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:hover .contact-platform,
-  html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:hover .contact-text,
-  html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:hover .contact-platform,
-  html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:hover .contact-text {
+  html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:hover .contact-text {
     color: var(--sumi-accent) !important;
   }
 }
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:focus,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:focus {
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:focus {
   outline: none;
 }
 html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:active,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:focus-visible,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:active,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:focus-visible {
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:focus-visible {
   background: none !important;
   color: var(--sumi-accent) !important;
   border-color: var(--sumi-accent) !important;
@@ -110,19 +95,17 @@ html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__
 html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:active .contact-platform,
 html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:active .contact-text,
 html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:focus-visible .contact-platform,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:focus-visible .contact-text,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:active .contact-platform,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:active .contact-text,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:focus-visible .contact-platform,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:focus-visible .contact-text {
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:focus-visible .contact-text {
   color: var(--sumi-accent) !important;
 }
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:focus-visible,
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn-col:focus-visible {
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content a.contact-btn:focus-visible {
   outline: 2px solid var(--sumi-text) !important;
   outline-offset: 2px !important;
 }
 html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .contact-platform {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
   flex-shrink: 0;
   margin: 0;
   font-family: "Plus Jakarta Sans", system-ui, sans-serif;
@@ -130,6 +113,14 @@ html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__
   line-height: 26px;
   font-weight: 600;
   color: var(--sumi-text);
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .contact-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: inherit;
+  fill: currentColor;
 }
 html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .contact-text {
   min-width: 0;
@@ -144,25 +135,6 @@ html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__
   word-break: normal;
   overflow-wrap: break-word;
 }
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .yt-header {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: baseline;
-  column-gap: 1rem;
-  row-gap: 0.25rem;
-  width: 100%;
-}
-html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .yt-desc {
-  margin: 0;
-  width: 100%;
-  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
-  font-size: 15px;
-  line-height: 26px;
-  font-weight: 400;
-  color: var(--sumi-text-secondary);
-  overflow-wrap: break-word;
-}
 </style>
 
 <div class="contact-group">
@@ -170,17 +142,17 @@ html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__
   <ul class="contact-links">
     <li>
       <a href="https://www.linkedin.com/in/mizoridh" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">LinkedIn</span>
+        <span class="contact-platform">{% include contact-icon.html name="linkedin" %}<span>LinkedIn</span></span>
       </a>
     </li>
     <li>
       <a href="https://www.wantedly.com/id/muhammad_ali_ridho" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">Wantedly</span>
+        <span class="contact-platform">{% include contact-icon.html name="wantedly" %}<span>Wantedly</span></span>
       </a>
     </li>
     <li>
       <a href="https://github.com/mizoarkatamarenaldy" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">GitHub</span>
+        <span class="contact-platform">{% include contact-icon.html name="github" %}<span>GitHub</span></span>
         <span class="contact-text">@mizoarkatamarenaldy</span>
       </a>
     </li>
@@ -192,101 +164,20 @@ html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__
   <ul class="contact-links">
     <li>
       <a href="mailto:mizoarkatamarenaldy@gmail.com" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">Email</span>
+        <span class="contact-platform">{% include contact-icon.html name="email" %}<span>Email</span></span>
         <span class="contact-text">mizoarkatamarenaldy@gmail.com</span>
       </a>
     </li>
     <li>
       <a href="https://wa.me/6283866291451" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">WhatsApp</span>
+        <span class="contact-platform">{% include contact-icon.html name="whatsapp" %}<span>WhatsApp</span></span>
         <span class="contact-text">WhatsApp Business</span>
       </a>
     </li>
     <li>
-      <a href="https://discord.com/users/620568059446296586" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">Discord</span>
-        <span class="contact-text">mizoarkatamarenaldy</span>
-      </a>
-    </li>
-    <li>
       <a href="https://line.me/ti/p/~mizoarkatamarenaldy" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">LINE</span>
+        <span class="contact-platform">{% include contact-icon.html name="line" %}<span>LINE</span></span>
         <span class="contact-text">mizoarkatamarenaldy</span>
-      </a>
-    </li>
-  </ul>
-</div>
-
-<div class="contact-group">
-  <h2 id="social">ソーシャル</h2>
-  <ul class="contact-links">
-    <li>
-      <a href="https://www.instagram.com/mizoarkatamarenaldy/" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">Instagram</span>
-        <span class="contact-text">@mizoarkatamarenaldy</span>
-      </a>
-    </li>
-    <li>
-      <a href="https://www.threads.com/@mizoarkatamarenaldy" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">Threads</span>
-        <span class="contact-text">@mizoarkatamarenaldy</span>
-      </a>
-    </li>
-    <li>
-      <a href="https://tiktok.com/@mizoarkatamarenaldy" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">TikTok</span>
-        <span class="contact-text">@mizoarkatamarenaldy</span>
-      </a>
-    </li>
-    <li>
-      <a href="https://x.com/mizoarkrenaldy" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">X</span>
-        <span class="contact-text">@mizoarkrenaldy</span>
-      </a>
-    </li>
-    <li>
-      <a href="https://facebook.com/MizoArkatamaRenaldy" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">Facebook</span>
-        <span class="contact-text">Mizo Arkatama Renaldy</span>
-      </a>
-    </li>
-    <li>
-      <a href="https://id.quora.com/profile/Mizo-Arkatama-Renaldy/" class="contact-btn" target="_blank" rel="noopener noreferrer">
-        <span class="contact-platform">Quora</span>
-        <span class="contact-text">Mizo Arkatama Renaldy</span>
-      </a>
-    </li>
-  </ul>
-</div>
-
-<div class="contact-group">
-  <h2 id="youtube">YouTube</h2>
-  <ul class="contact-links">
-    <li>
-      <a href="https://www.youtube.com/@MizoArkatamaRenaldy" class="contact-btn-col" target="_blank" rel="noopener noreferrer">
-        <div class="yt-header">
-          <span class="contact-platform">YouTube</span>
-          <span class="contact-text">@MizoArkatamaRenaldy</span>
-        </div>
-        <div class="yt-desc">メインチャンネル、心理学など</div>
-      </a>
-    </li>
-    <li>
-      <a href="https://www.youtube.com/@MizoAR" class="contact-btn-col" target="_blank" rel="noopener noreferrer">
-        <div class="yt-header">
-          <span class="contact-platform">YouTube</span>
-          <span class="contact-text">@MizoAR</span>
-        </div>
-        <div class="yt-desc">ゲーム実況</div>
-      </a>
-    </li>
-    <li>
-      <a href="https://www.youtube.com/@MizoKoubou" class="contact-btn-col" target="_blank" rel="noopener noreferrer">
-        <div class="yt-header">
-          <span class="contact-platform">YouTube</span>
-          <span class="contact-text">@MizoKoubou</span>
-        </div>
-        <div class="yt-desc">その他のランダムなこと</div>
       </a>
     </li>
   </ul>

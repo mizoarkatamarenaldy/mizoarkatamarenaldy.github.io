@@ -10,6 +10,11 @@ Aturan:
 
 ---
 
+## #70 | Perbarui halaman Contact (6 jalur aktif dan ikon monokrom)
+- Tanggal: 2026-12-20
+- File: `_includes/contact-icon.html`, `_pages/en-contact.md`, `_pages/id-contact.md`, `_pages/ja-contact.md`, `dev/CHANGELOG.md`, `dev/PLAN.md`
+- Alasan: Mengurangi daftar kontak di ketiga bahasa (`_pages/id-contact.md`, `_pages/en-contact.md`, `_pages/ja-contact.md`) dari 16 menjadi 6 kartu aktif dalam 2 bagian yang dipertahankan (Profesional: LinkedIn, Wantedly, GitHub; Pesan langsung: Email, WhatsApp, LINE) dan menghapus Discord, seluruh bagian Sosial, serta seluruh bagian YouTube beserta aturan CSS YouTube yang tidak lagi terpakai (`.contact-btn-col`, `.yt-header`, `.yt-desc`), tanpa mengubah salam pembuka manual, URL tautan, handle, email, label terjemahan, `.well-known/discord`, `_config.yml`, `_includes/head/custom.html`, maupun `_kanade.scss`. Menambahkan `_includes/contact-icon.html` berisi 6 inline SVG monokrom solid seragam menggunakan `fill="currentColor"` (`18px`, `aria-hidden="true"`, `focusable="false"`, tanpa warna hardcode dan tanpa CDN eksternal baru) yang path-nya diambil dan diverifikasi dari Simple Icons v16.41.0 (Wantedly, GitHub, WhatsApp, LINE) serta Font Awesome Free v7.3.1 (LinkedIn, Email), lalu menatanya sejajar di kiri label platform (`inline-flex`, `align-items: center`, `gap: 0.625rem`, `flex-shrink: 0`) dengan teks sekunder tetap rata kanan dan mewarisi warna tema gelap/terang beserta state hover, visited, active, dan `:focus-visible`. Memperbarui deskripsi `Contact` dan mencentang tugas selesai di `dev/PLAN.md`.
+
 ## #69 | Revisi prodi Psikologi Islam dan tambah link kampus di halaman About
 - Tanggal: 2026-12-20
 - File: `_pages/en-about.md`, `_pages/id-about.md`, `_pages/ja-about.md`, `dev/CHANGELOG.md`

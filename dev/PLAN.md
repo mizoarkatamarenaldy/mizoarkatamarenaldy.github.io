@@ -41,7 +41,7 @@ mizoarkatamarenaldy.github.io/
       │     └── CV
       │
       ├── Contact
-      │     └── Semua sosmed (termasuk LinkedIn) + beberapa channel YouTube
+      │     └── 6 jalur kontak aktif (Profesional: LinkedIn, Wantedly, GitHub; Pesan langsung: Email, WhatsApp, LINE) dengan ikon monokrom
       │
       └── Easter egg Kanade (tersembunyi)
             ├── URL berisi kanji 奏, kanji di-blend ke background
@@ -73,6 +73,7 @@ mizoarkatamarenaldy.github.io/
 - [x] Kembalikan teks Powered by di footer
 - [x] Restruktur kategori Big Eleventh Skills
 - [x] Perbaiki nama kategori dan skill di halaman en dan ja
+- [x] Perbarui halaman Contact (6 jalur kontak aktif dan ikon monokrom)
 
 ## Selesai
 - [x] Halaman pilih bahasa
