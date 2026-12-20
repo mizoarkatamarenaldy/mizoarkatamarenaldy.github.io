@@ -536,3 +536,39 @@ Cek manual:
 - Cek mode gelap dan mode terang. Footer tetap rapi dan terbaca.
 - Cek lebar layar HP. Footer tetap rapi dan tidak ada teks terpotong.
 - Jalankan `python scripts/check-languages.py`. Tidak ada error, dan tidak ada peringatan warna hardcode baru.
+
+## Restruktur kategori Big Eleventh Skills
+
+Tujuan: Mengganti pengelompokan portofolio di web (Main Portfolio dan Additional Portfolio) menjadi 4 kategori sesuai Big Eleventh Skills terbaru, supaya jumlah halaman sejajar dengan 11 skill.
+
+Tempat dan tampilan:
+- HOME menampilkan 4 elemen buka-tutup (tag `<details>`, tanpa JavaScript), satu per kategori, dengan urutan dan isi persis seperti ini. Tiap skill berupa tombol link ke halamannya, seperti tombol yang dipakai sekarang:
+  1. Fokus Karier: Psikologi, HR, Data Science/Analyst, Linguistik Terapan & Multilingual
+  2. Teknologi: AI Engineer, Developer
+  3. Produk & Komunikasi: Desain & UI/UX, Literasi & Creative Writing, Entrepreneurship
+  4. Beyond Work: Audio & Komposisi Musik, Ilustrasi & Seni Visual
+- Fokus Karier mengikuti perilaku buka-tutup Main Portfolio yang sekarang. Tiga kategori lain mengikuti perilaku Additional Portfolio yang sekarang.
+- Teks "Main Portfolio" dan "Additional Portfolio" diganti nama kategori di atas. Kata "pilar" dan "sayap" tidak tampil di mana pun di web.
+
+Aturan:
+- Halaman yang sudah ada dipakai ulang dengan slug yang sama, jadi tidak ada URL yang berubah. Hanya judul dan posisinya yang menyesuaikan:
+  - Fokus Karier: psychology, hr, data (judul jadi "Data Science/Analyst"), linguistics (judul jadi "Linguistik Terapan & Multilingual")
+  - Teknologi: developer
+  - Produk & Komunikasi: design (judul jadi "Desain & UI/UX"), writing (judul jadi "Literasi & Creative Writing"), entrepreneurship (judul jadi "Entrepreneurship")
+  - Beyond Work: music (judul jadi "Audio & Komposisi Musik"), illustration (judul jadi "Ilustrasi & Seni Visual")
+- Satu halaman baru: AI Engineer, slug `ai-engineer`, file `_pages/{lang}-portfolio-ai-engineer.md` untuk id, en, ja. Ikuti kerangka halaman portofolio yang sudah ada, isinya judul dan satu baris "[TEKS DARI MIZO]". Jangan tulis isi sendiri.
+- Nama skill yang tidak berubah (Psikologi, HR, Developer) tetap memakai terjemahan yang sudah ada di tiap bahasa. Semua nama skill lain dan semua nama kategori dipakai persis seperti di daftar di atas di ketiga bahasa. Terjemahan ditambahkan Mizo belakangan.
+- Halaman Kuliner (culinary) tidak termasuk 11 skill dan dihapus total: hapus file `_pages/{lang}-portfolio-culinary.md` untuk id, en, ja dengan git rm, hapus dari HOME dan dari _data/portfolio-nav.yml, dan hapus semua link lain ke `/portfolio/culinary/` kalau ada.
+- Urutan Sebelumnya/Berikutnya di _data/portfolio-nav.yml mengikuti urutan 11 skill di atas.
+- Sengaja TIDAK dilakukan: mengubah isi teks halaman yang sudah ada, mengubah salam pembuka, halaman About, Contact, 3E, footer, atau easter egg Kanade, dan menulis konten baru.
+
+Data:
+- Tidak ada backend dan tidak ada perubahan data. Perbarui bagian "Mapping web" dan dua baris status halaman portofolio (Main Portfolio dan Additional Portfolio) di dev/PLAN.md. Perbarui juga bagian "Aturan mapping" dan tabel "Slug URL" di dev/STRUKTUR.md (tambah ai-engineer, hapus baris culinary).
+
+Cek manual:
+- Buka HOME di /id/, /en/, /ja/: ada 4 kategori dengan urutan dan isi persis seperti di atas, dan tidak ada teks Main Portfolio, Additional Portfolio, pilar, sayap, atau Kuliner.
+- Klik ke-11 skill di tiga bahasa: semua halaman terbuka tanpa 404, dan URL lama (psychology, hr, linguistics, data, developer, design, writing, entrepreneurship, music, illustration) masih jalan.
+- Buka /id/portfolio/culinary/, /en/portfolio/culinary/, dan /ja/portfolio/culinary/: menampilkan halaman 404, dan tidak ada link ke URL itu di mana pun di repo.
+- Di tiap halaman skill, tombol Sebelumnya/Berikutnya mengikuti urutan 11 skill, tombol ganti bahasa membawa ke halaman setara, dan tombol Kembali ke HOME berfungsi.
+- Jalankan python scripts/check-languages.py: tidak ada error baru.
+- Mode terang, mode gelap, dan tampilan mobile: HOME tetap rapi dan tidak ada warna atau font baru.

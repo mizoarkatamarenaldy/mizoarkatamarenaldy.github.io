@@ -16,25 +16,37 @@ description: "ミゾ・アルカタマ・レナルディのポートフォリオ
 
 <aside class="sumi-sidebar">
 <details class="sumi-group" open>
-<summary><h2 class="sumi-group-title">メインポートフォリオ</h2></summary>
+<summary><h2 class="sumi-group-title">Fokus Karier</h2></summary>
 <ul class="sumi-list sumi-list--main">
 <li><a class="sumi-row" href="/ja/portfolio/psychology/"><span class="sumi-row-name">心理学</span><span class="sumi-row-num">01</span></a></li>
 <li><a class="sumi-row" href="/ja/portfolio/hr/"><span class="sumi-row-name">HR</span><span class="sumi-row-num">02</span></a></li>
-<li><a class="sumi-row" href="/ja/portfolio/linguistics/"><span class="sumi-row-name">言語学</span><span class="sumi-row-num">03</span></a></li>
+<li><a class="sumi-row" href="/ja/portfolio/data/"><span class="sumi-row-name">Data Science/Analyst</span><span class="sumi-row-num">03</span></a></li>
+<li><a class="sumi-row" href="/ja/portfolio/linguistics/"><span class="sumi-row-name">Linguistik Terapan &amp; Multilingual</span><span class="sumi-row-num">04</span></a></li>
 </ul>
 </details>
 
 <details class="sumi-group">
-<summary><h2 class="sumi-group-title">追加ポートフォリオ</h2></summary>
+<summary><h2 class="sumi-group-title">Teknologi</h2></summary>
 <ul class="sumi-list sumi-list--additional">
+<li><a class="sumi-row" href="/ja/portfolio/ai-engineer/"><span class="sumi-row-name">AI Engineer</span></a></li>
 <li><a class="sumi-row" href="/ja/portfolio/developer/"><span class="sumi-row-name">開発</span></a></li>
-<li><a class="sumi-row" href="/ja/portfolio/data/"><span class="sumi-row-name">データ</span></a></li>
-<li><a class="sumi-row" href="/ja/portfolio/design/"><span class="sumi-row-name">デザイン</span></a></li>
-<li><a class="sumi-row" href="/ja/portfolio/illustration/"><span class="sumi-row-name">イラスト</span></a></li>
-<li><a class="sumi-row" href="/ja/portfolio/writing/"><span class="sumi-row-name">執筆</span></a></li>
-<li><a class="sumi-row" href="/ja/portfolio/music/"><span class="sumi-row-name">音楽</span></a></li>
-<li><a class="sumi-row" href="/ja/portfolio/culinary/"><span class="sumi-row-name">料理</span></a></li>
-<li><a class="sumi-row" href="/ja/portfolio/entrepreneurship/"><span class="sumi-row-name">起業</span></a></li>
+</ul>
+</details>
+
+<details class="sumi-group">
+<summary><h2 class="sumi-group-title">Produk &amp; Komunikasi</h2></summary>
+<ul class="sumi-list sumi-list--additional">
+<li><a class="sumi-row" href="/ja/portfolio/design/"><span class="sumi-row-name">Desain &amp; UI/UX</span></a></li>
+<li><a class="sumi-row" href="/ja/portfolio/writing/"><span class="sumi-row-name">Literasi &amp; Creative Writing</span></a></li>
+<li><a class="sumi-row" href="/ja/portfolio/entrepreneurship/"><span class="sumi-row-name">Entrepreneurship</span></a></li>
+</ul>
+</details>
+
+<details class="sumi-group">
+<summary><h2 class="sumi-group-title">Beyond Work</h2></summary>
+<ul class="sumi-list sumi-list--additional">
+<li><a class="sumi-row" href="/ja/portfolio/music/"><span class="sumi-row-name">Audio &amp; Komposisi Musik</span></a></li>
+<li><a class="sumi-row" href="/ja/portfolio/illustration/"><span class="sumi-row-name">Ilustrasi &amp; Seni Visual</span></a></li>
 </ul>
 </details>
 </aside>

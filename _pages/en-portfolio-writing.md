@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Writing"
+title: "Literasi & Creative Writing"
 permalink: /en/portfolio/writing/
 lang: en
 change_lang_text: "Change language"

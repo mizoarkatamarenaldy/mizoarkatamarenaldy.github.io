@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "音楽"
+title: "Audio & Komposisi Musik"
 permalink: /ja/portfolio/music/
 lang: ja
 change_lang_text: "言語を変更"

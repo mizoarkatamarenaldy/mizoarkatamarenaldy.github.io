@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "料理"
-permalink: /ja/portfolio/culinary/
+title: "AI Engineer"
+permalink: /ja/portfolio/ai-engineer/
 lang: ja
 change_lang_text: "言語を変更"
 ---

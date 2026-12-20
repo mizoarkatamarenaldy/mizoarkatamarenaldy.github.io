@@ -21,15 +21,15 @@ SLUGS = {
     "contact": "/{lang}/contact/",
     "portfolio-psychology": "/{lang}/portfolio/psychology/",
     "portfolio-hr": "/{lang}/portfolio/hr/",
-    "portfolio-linguistics": "/{lang}/portfolio/linguistics/",
-    "portfolio-developer": "/{lang}/portfolio/developer/",
     "portfolio-data": "/{lang}/portfolio/data/",
+    "portfolio-linguistics": "/{lang}/portfolio/linguistics/",
+    "portfolio-ai-engineer": "/{lang}/portfolio/ai-engineer/",
+    "portfolio-developer": "/{lang}/portfolio/developer/",
     "portfolio-design": "/{lang}/portfolio/design/",
-    "portfolio-illustration": "/{lang}/portfolio/illustration/",
     "portfolio-writing": "/{lang}/portfolio/writing/",
+    "portfolio-entrepreneurship": "/{lang}/portfolio/entrepreneurship/",
     "portfolio-music": "/{lang}/portfolio/music/",
-    "portfolio-culinary": "/{lang}/portfolio/culinary/",
-    "portfolio-entrepreneurship": "/{lang}/portfolio/entrepreneurship/"
+    "portfolio-illustration": "/{lang}/portfolio/illustration/"
 }
 
 EXPECTED_PERMALINKS = set()

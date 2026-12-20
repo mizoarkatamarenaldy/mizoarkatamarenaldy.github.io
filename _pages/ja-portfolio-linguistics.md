@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "言語学"
+title: "Linguistik Terapan & Multilingual"
 permalink: /ja/portfolio/linguistics/
 lang: ja
 change_lang_text: "言語を変更"

@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Menulis"
+title: "Literasi & Creative Writing"
 permalink: /id/portfolio/writing/
 lang: id
 change_lang_text: "Ganti bahasa"

@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "Culinary"
-permalink: /en/portfolio/culinary/
+title: "AI Engineer"
+permalink: /en/portfolio/ai-engineer/
 lang: en
 change_lang_text: "Change language"
 ---

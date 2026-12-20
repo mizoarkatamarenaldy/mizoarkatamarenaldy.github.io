@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "執筆"
+title: "Literasi & Creative Writing"
 permalink: /ja/portfolio/writing/
 lang: ja
 change_lang_text: "言語を変更"

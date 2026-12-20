@@ -18,19 +18,21 @@ mizoarkatamarenaldy.github.io/
       │     ├── Motto 3E (Equilibrium Equivalence Equity)
       │     │     teksnya sendiri jadi link ke halaman 3E,
       │     │     ada tanda saat kursor diarahkan (hover)
-      │     ├── [buka-tutup] Main Portfolio
+      │     ├── [buka-tutup] Fokus Karier
       │     │     ├── Psikologi
       │     │     ├── HR
-      │     │     └── Linguistik
-      │     └── [buka-tutup] Additional Portfolio
-      │           ├── Developer
-      │           ├── Data
-      │           ├── Desain
-      │           ├── Ilustrasi
-      │           ├── Menulis
-      │           ├── Musik
-      │           ├── Kuliner
-      │           └── Wirausaha
+      │     │     ├── Data Science/Analyst
+      │     │     └── Linguistik Terapan & Multilingual
+      │     ├── [buka-tutup] Teknologi
+      │     │     ├── AI Engineer
+      │     │     └── Developer
+      │     ├── [buka-tutup] Produk & Komunikasi
+      │     │     ├── Desain & UI/UX
+      │     │     ├── Literasi & Creative Writing
+      │     │     └── Entrepreneurship
+      │     └── [buka-tutup] Beyond Work
+      │           ├── Audio & Komposisi Musik
+      │           └── Ilustrasi & Seni Visual
       │
       ├── 3E (detail framework, halaman terpisah)
       │
@@ -52,8 +54,8 @@ mizoarkatamarenaldy.github.io/
 ## Status fitur
 - [/] Halaman 3E — kerangka selesai, isi menunggu Mizo
 - [/] Halaman About (latar belakang, pengalaman hidup, CV) — kerangka selesai, isi menunggu Mizo
-- [/] Halaman Main Portfolio (Psikologi, HR, Linguistik) — kerangka selesai, isi menunggu Mizo
-- [/] Halaman Additional Portfolio (8 halaman) — kerangka selesai, isi menunggu Mizo
+- [/] Halaman portofolio Fokus Karier (Psikologi, HR, Data Science/Analyst, Linguistik Terapan & Multilingual) — kerangka selesai, isi menunggu Mizo
+- [/] Halaman portofolio Teknologi, Produk & Komunikasi, dan Beyond Work (7 halaman; Developer sudah berisi daftar repo) — kerangka selesai, isi menunggu Mizo
 - [/] Easter egg Kanade (3 bahasa) — kerangka selesai, teks masih [TEKS DARI MIZO]
 - [x] Samakan nama portofolio dengan Big Eleventh Skills
 - [x] Perpendek nama portofolio jadi 1 kata
@@ -69,6 +71,7 @@ mizoarkatamarenaldy.github.io/
 - [x] Samakan warna latar HOME dan sub-halaman
 - [x] Bersihkan teks footer
 - [x] Kembalikan teks Powered by di footer
+- [x] Restruktur kategori Big Eleventh Skills
 
 ## Selesai
 - [x] Halaman pilih bahasa

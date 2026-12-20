@@ -16,25 +16,37 @@ description: "Portfolio of Mizo Arkatama Renaldy. Showcasing works and projects 
 
 <aside class="sumi-sidebar">
 <details class="sumi-group" open>
-<summary><h2 class="sumi-group-title">Main Portfolio</h2></summary>
+<summary><h2 class="sumi-group-title">Fokus Karier</h2></summary>
 <ul class="sumi-list sumi-list--main">
 <li><a class="sumi-row" href="/en/portfolio/psychology/"><span class="sumi-row-name">Psychology</span><span class="sumi-row-num">01</span></a></li>
 <li><a class="sumi-row" href="/en/portfolio/hr/"><span class="sumi-row-name">HR</span><span class="sumi-row-num">02</span></a></li>
-<li><a class="sumi-row" href="/en/portfolio/linguistics/"><span class="sumi-row-name">Linguistics</span><span class="sumi-row-num">03</span></a></li>
+<li><a class="sumi-row" href="/en/portfolio/data/"><span class="sumi-row-name">Data Science/Analyst</span><span class="sumi-row-num">03</span></a></li>
+<li><a class="sumi-row" href="/en/portfolio/linguistics/"><span class="sumi-row-name">Linguistik Terapan &amp; Multilingual</span><span class="sumi-row-num">04</span></a></li>
 </ul>
 </details>
 
 <details class="sumi-group">
-<summary><h2 class="sumi-group-title">Additional Portfolio</h2></summary>
+<summary><h2 class="sumi-group-title">Teknologi</h2></summary>
 <ul class="sumi-list sumi-list--additional">
+<li><a class="sumi-row" href="/en/portfolio/ai-engineer/"><span class="sumi-row-name">AI Engineer</span></a></li>
 <li><a class="sumi-row" href="/en/portfolio/developer/"><span class="sumi-row-name">Developer</span></a></li>
-<li><a class="sumi-row" href="/en/portfolio/data/"><span class="sumi-row-name">Data</span></a></li>
-<li><a class="sumi-row" href="/en/portfolio/design/"><span class="sumi-row-name">Design</span></a></li>
-<li><a class="sumi-row" href="/en/portfolio/illustration/"><span class="sumi-row-name">Illustration</span></a></li>
-<li><a class="sumi-row" href="/en/portfolio/writing/"><span class="sumi-row-name">Writing</span></a></li>
-<li><a class="sumi-row" href="/en/portfolio/music/"><span class="sumi-row-name">Music</span></a></li>
-<li><a class="sumi-row" href="/en/portfolio/culinary/"><span class="sumi-row-name">Culinary</span></a></li>
+</ul>
+</details>
+
+<details class="sumi-group">
+<summary><h2 class="sumi-group-title">Produk &amp; Komunikasi</h2></summary>
+<ul class="sumi-list sumi-list--additional">
+<li><a class="sumi-row" href="/en/portfolio/design/"><span class="sumi-row-name">Desain &amp; UI/UX</span></a></li>
+<li><a class="sumi-row" href="/en/portfolio/writing/"><span class="sumi-row-name">Literasi &amp; Creative Writing</span></a></li>
 <li><a class="sumi-row" href="/en/portfolio/entrepreneurship/"><span class="sumi-row-name">Entrepreneurship</span></a></li>
+</ul>
+</details>
+
+<details class="sumi-group">
+<summary><h2 class="sumi-group-title">Beyond Work</h2></summary>
+<ul class="sumi-list sumi-list--additional">
+<li><a class="sumi-row" href="/en/portfolio/music/"><span class="sumi-row-name">Audio &amp; Komposisi Musik</span></a></li>
+<li><a class="sumi-row" href="/en/portfolio/illustration/"><span class="sumi-row-name">Ilustrasi &amp; Seni Visual</span></a></li>
 </ul>
 </details>
 </aside>

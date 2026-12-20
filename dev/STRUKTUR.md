@@ -12,8 +12,11 @@
   `{% include portfolio-nav.html %}` (dipasang otomatis di _layouts/single.html)
 
 ## Aturan mapping
-- Main Portfolio = 3 halaman terpisah (Psikologi, HR, Linguistik), karena kontennya banyak.
-- Additional Portfolio = 8 halaman.
+- 11 halaman portofolio dibagi menjadi 4 kategori sesuai Big Eleventh Skills:
+  - Fokus Karier (terbuka saat dimuat): 4 halaman (Psikologi, HR, Data Science/Analyst, Linguistik Terapan & Multilingual).
+  - Teknologi (tertutup saat dimuat): 2 halaman (AI Engineer, Developer).
+  - Produk & Komunikasi (tertutup saat dimuat): 3 halaman (Desain & UI/UX, Literasi & Creative Writing, Entrepreneurship).
+  - Beyond Work (tertutup saat dimuat): 2 halaman (Audio & Komposisi Musik, Ilustrasi & Seni Visual).
 - Elemen buka-tutup dipakai di HOME saja. Pakai tag `<details>` (tanpa JavaScript).
   Kalau isinya Markdown, tambahkan `markdown="1"` di tag `<details>`.
 - Konten paling mentok: embed video YouTube atau foto yang ditempel langsung.
@@ -30,14 +33,14 @@ File di `_pages/` bernama `{lang}-{slug}.md`, `/` di slug diganti `-`
 | 3E | `/{lang}/3e/` |
 | About | `/{lang}/about/` |
 | Contact | `/{lang}/contact/` |
-| Main Portfolio: Psikologi | `/{lang}/portfolio/psychology/` |
-| Main Portfolio: HR | `/{lang}/portfolio/hr/` |
-| Main Portfolio: Linguistik | `/{lang}/portfolio/linguistics/` |
-| Additional: Developer | `/{lang}/portfolio/developer/` |
-| Additional: Data | `/{lang}/portfolio/data/` |
-| Additional: Desain | `/{lang}/portfolio/design/` |
-| Additional: Ilustrasi | `/{lang}/portfolio/illustration/` |
-| Additional: Menulis | `/{lang}/portfolio/writing/` |
-| Additional: Musik | `/{lang}/portfolio/music/` |
-| Additional: Kuliner | `/{lang}/portfolio/culinary/` |
-| Additional: Wirausaha | `/{lang}/portfolio/entrepreneurship/` |
+| Fokus Karier: Psikologi | `/{lang}/portfolio/psychology/` |
+| Fokus Karier: HR | `/{lang}/portfolio/hr/` |
+| Fokus Karier: Data Science/Analyst | `/{lang}/portfolio/data/` |
+| Fokus Karier: Linguistik Terapan & Multilingual | `/{lang}/portfolio/linguistics/` |
+| Teknologi: AI Engineer | `/{lang}/portfolio/ai-engineer/` |
+| Teknologi: Developer | `/{lang}/portfolio/developer/` |
+| Produk & Komunikasi: Desain & UI/UX | `/{lang}/portfolio/design/` |
+| Produk & Komunikasi: Literasi & Creative Writing | `/{lang}/portfolio/writing/` |
+| Produk & Komunikasi: Entrepreneurship | `/{lang}/portfolio/entrepreneurship/` |
+| Beyond Work: Audio & Komposisi Musik | `/{lang}/portfolio/music/` |
+| Beyond Work: Ilustrasi & Seni Visual | `/{lang}/portfolio/illustration/` |

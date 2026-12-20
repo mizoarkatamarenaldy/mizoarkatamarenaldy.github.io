@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Linguistik"
+title: "Linguistik Terapan & Multilingual"
 permalink: /id/portfolio/linguistics/
 lang: id
 change_lang_text: "Ganti bahasa"

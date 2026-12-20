@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "起業"
+title: "Entrepreneurship"
 permalink: /ja/portfolio/entrepreneurship/
 lang: ja
 change_lang_text: "言語を変更"

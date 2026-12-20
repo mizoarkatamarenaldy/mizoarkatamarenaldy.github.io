@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "Kuliner"
-permalink: /id/portfolio/culinary/
+title: "AI Engineer"
+permalink: /id/portfolio/ai-engineer/
 lang: id
 change_lang_text: "Ganti bahasa"
 ---
