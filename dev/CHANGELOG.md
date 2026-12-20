@@ -10,6 +10,11 @@ Aturan:
 
 ---
 
+## #71 | Isi teks perkenalan Mizo di halaman HOME (id, en, ja)
+- Tanggal: 2026-12-20
+- File: `_pages/en-main.md`, `_pages/id-main.md`, `_pages/ja-main.md`, `dev/CHANGELOG.md`, `dev/PLAN.md`
+- Alasan: Mengganti placeholder `[TEKS DARI MIZO]` pada elemen `<p class="sumi-summary">` di halaman HOME tiga bahasa (`_pages/id-main.md`, `_pages/en-main.md`, `_pages/ja-main.md`) dengan teks perkenalan final tanpa mengubah salam pembuka, nama lengkap, motto 3E beserta tautannya, daftar kategori portofolio `<details>`, struktur HTML/Markdown/CSS pembungkusnya, maupun placeholder di halaman lain. Menambahkan item selesai di bagian `## Status fitur` pada `dev/PLAN.md`.
+
 ## #70 | Perbarui halaman Contact (6 jalur aktif dan ikon monokrom)
 - Tanggal: 2026-12-20
 - File: `_includes/contact-icon.html`, `_pages/en-contact.md`, `_pages/id-contact.md`, `_pages/ja-contact.md`, `dev/CHANGELOG.md`, `dev/PLAN.md`
