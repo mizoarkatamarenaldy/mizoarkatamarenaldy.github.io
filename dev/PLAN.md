@@ -53,7 +53,7 @@ mizoarkatamarenaldy.github.io/
 
 ## Status fitur
 - [/] Halaman 3E — kerangka selesai, isi menunggu Mizo
-- [/] Halaman About (latar belakang, pengalaman hidup, CV) — kerangka selesai, isi menunggu Mizo
+- [/] Halaman About (latar belakang, pengalaman hidup, CV) — kerangka dan draf profil selesai, CV menunggu Mizo
 - [/] Halaman portofolio Fokus Karier (Psikologi, HR, Data Science/Analyst, Linguistik Terapan & Multilingual) — kerangka selesai, isi menunggu Mizo
 - [/] Halaman portofolio Teknologi, Produk & Komunikasi, dan Beyond Work (7 halaman; Developer sudah berisi daftar repo) — kerangka selesai, isi menunggu Mizo
 - [/] Easter egg Kanade (3 bahasa) — kerangka selesai, teks masih [TEKS DARI MIZO]

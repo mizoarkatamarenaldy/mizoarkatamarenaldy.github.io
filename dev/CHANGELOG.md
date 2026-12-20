@@ -10,6 +10,11 @@ Aturan:
 
 ---
 
+## #68 | Isi draf profil halaman About dalam tiga bahasa
+- Tanggal: 2026-12-20
+- File: `_pages/en-about.md`, `_pages/id-about.md`, `_pages/ja-about.md`, `dev/CHANGELOG.md`, `dev/PLAN.md`
+- Alasan: Memasukkan draf teks profil halaman About dalam bahasa Indonesia, Inggris, dan Jepang pada `_pages/id-about.md`, `_pages/en-about.md`, dan `_pages/ja-about.md` tanpa mengubah front matter maupun redaksi draf, serta menautkan 11 nama bidang kategori dan halaman Kontak ke slug internal resminya sesuai `dev/STRUKTUR.md` (tanpa mengubah JSON-LD Person di HOME). Memperbarui status halaman About di `dev/PLAN.md` menjadi kerangka dan draf profil selesai dengan tetap mempertahankan status `[/]` karena bagian CV masih menunggu Mizo.
+
 ## #67 | Perbaiki nama kategori dan skill di halaman en dan ja
 - Tanggal: 2026-12-20
 - File: `_pages/en-main.md`, `_pages/en-portfolio-design.md`, `_pages/en-portfolio-illustration.md`, `_pages/en-portfolio-linguistics.md`, `_pages/en-portfolio-music.md`, `_pages/en-portfolio-writing.md`, `_pages/ja-main.md`, `_pages/ja-portfolio-ai-engineer.md`, `_pages/ja-portfolio-data.md`, `_pages/ja-portfolio-design.md`, `_pages/ja-portfolio-entrepreneurship.md`, `_pages/ja-portfolio-illustration.md`, `_pages/ja-portfolio-linguistics.md`, `_pages/ja-portfolio-music.md`, `_pages/ja-portfolio-writing.md`, `dev/CHANGELOG.md`, `dev/PLAN.md`, `dev/PLANSPEC.md`
