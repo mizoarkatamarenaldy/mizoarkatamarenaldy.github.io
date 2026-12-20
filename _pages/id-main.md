@@ -8,7 +8,7 @@ description: "Portofolio Mizo Arkatama Renaldy. Menampilkan karya dan proyek di 
 ---
 
 <div class="sumi-hero">
-<p class="sumi-greeting">Halo! Selamat datang di portofolio saya. Halaman ini masih dalam tahap pengembangan — nantikan konten selengkapnya! 🚧</p>
+<p class="sumi-greeting">Selamat datang. Sebagian proyek masih dalam proses kurasi dan penulisan.</p>
 <h1 class="sumi-name">Mizo Arkatama Renaldy</h1>
 <p class="sumi-motto"><a href="/id/3e/" title="Baca tentang framework 3E">Equilibrium Equivalence Equity</a></p>
 <p class="sumi-summary">Mahasiswa Psikologi yang bergerak di titik temu antara manusia, data, dan bahasa. Saya menerjemahkan dinamika perilaku menjadi keputusan dan sistem kerja yang terukur, adil, serta relevan di lingkungan lintas budaya.</p>

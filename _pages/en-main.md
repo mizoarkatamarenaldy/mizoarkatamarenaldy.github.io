@@ -8,7 +8,7 @@ description: "Portfolio of Mizo Arkatama Renaldy. Showcasing works and projects 
 ---
 
 <div class="sumi-hero">
-<p class="sumi-greeting">Hello! Welcome to my portfolio. This page is still under construction — stay tuned for more content! 🚧</p>
+<p class="sumi-greeting">Welcome. Some projects are still being curated and written up.</p>
 <h1 class="sumi-name">Mizo Arkatama Renaldy</h1>
 <p class="sumi-motto"><a href="/en/3e/" title="Read about the 3E framework">Equilibrium Equivalence Equity</a></p>
 <p class="sumi-summary">Psychology student working at the intersection of people, data, and language. I translate behavioral dynamics into decisions and work systems that are measurable, fair, and relevant in cross-cultural environments.</p>

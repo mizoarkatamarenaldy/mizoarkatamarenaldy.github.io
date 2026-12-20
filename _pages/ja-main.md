@@ -8,7 +8,7 @@ description: "ミゾ・アルカタマ・レナルディのポートフォリオ
 ---
 
 <div class="sumi-hero">
-<p class="sumi-greeting">こんにちは！ポートフォリオへようこそ。このページはただいま制作中です — お楽しみに！ 🚧</p>
+<p class="sumi-greeting">ようこそ。一部のプロジェクトは現在、選定・執筆中です。</p>
 <h1 class="sumi-name">Mizo Arkatama Renaldy</h1>
 <p class="sumi-motto"><a href="/ja/3e/" title="3Eフレームワークについて読む">Equilibrium Equivalence Equity</a></p>
 <p class="sumi-summary">人・データ・言語の交差点で活動する心理学専攻の学生です。行動のダイナミクスを、測定可能で公平、かつ異文化環境にも即した意思決定や業務システムへと落とし込んでいます。</p>

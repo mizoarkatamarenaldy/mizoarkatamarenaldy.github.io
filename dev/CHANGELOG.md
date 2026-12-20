@@ -10,6 +10,11 @@ Aturan:
 
 ---
 
+## #72 | Perbarui salam pembuka di halaman HOME (id, en, ja)
+- Tanggal: 2026-12-20
+- File: `_pages/en-main.md`, `_pages/id-main.md`, `_pages/ja-main.md`, `dev/CHANGELOG.md`, `dev/PLAN.md`
+- Alasan: Mengganti baris salam pembuka (teks tahap pengembangan beserta emoji konstruksi) pada elemen `<p class="sumi-greeting">` di halaman HOME tiga bahasa (`_pages/id-main.md`, `_pages/en-main.md`, `_pages/ja-main.md`) dengan teks final pilihan pemilik atas persetujuan eksplisit pemilik, tanpa mengubah nama lengkap, motto 3E beserta tautannya, paragraf perkenalan Mizo, daftar kategori portofolio `<details>`, struktur HTML/Markdown/CSS pembungkusnya, maupun salam pembuka di halaman lain. Menambahkan item selesai di bagian `## Status fitur` pada `dev/PLAN.md`.
+
 ## #71 | Isi teks perkenalan Mizo di halaman HOME (id, en, ja)
 - Tanggal: 2026-12-20
 - File: `_pages/en-main.md`, `_pages/id-main.md`, `_pages/ja-main.md`, `dev/CHANGELOG.md`, `dev/PLAN.md`
