@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Data Science/Analyst"
+title: "データサイエンス/アナリスト"
 permalink: /ja/portfolio/data/
 lang: ja
 change_lang_text: "言語を変更"

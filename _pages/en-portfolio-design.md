@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Desain & UI/UX"
+title: "Design & UI/UX"
 permalink: /en/portfolio/design/
 lang: en
 change_lang_text: "Change language"

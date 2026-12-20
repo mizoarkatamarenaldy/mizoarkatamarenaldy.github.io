@@ -572,3 +572,43 @@ Cek manual:
 - Di tiap halaman skill, tombol Sebelumnya/Berikutnya mengikuti urutan 11 skill, tombol ganti bahasa membawa ke halaman setara, dan tombol Kembali ke HOME berfungsi.
 - Jalankan python scripts/check-languages.py: tidak ada error baru.
 - Mode terang, mode gelap, dan tampilan mobile: HOME tetap rapi dan tidak ada warna atau font baru.
+
+## Perbaiki nama kategori dan skill di halaman en dan ja
+
+Tujuan: Setelah restruktur kategori Big Eleventh Skills, nama kategori dan nama skill di halaman en dan ja ikut memakai bahasa Indonesia. Nama harus mengikuti bahasa halamannya.
+
+Tempat dan tampilan:
+- Di semua tempat nama kategori atau nama skill tampil di halaman /en/ dan /ja/ (HOME, judul tiap halaman skill, _data/portfolio-nav.yml, tombol Sebelumnya/Berikutnya, dan tempat lain yang menampilkannya), ganti dengan nama di tabel ini. Halaman /id/ tidak diubah.
+
+| Indonesia | English | 日本語 |
+|---|---|---|
+| Fokus Karier | Career Focus | キャリアの軸 |
+| Teknologi | Technology | テクノロジー |
+| Produk & Komunikasi | Product & Communication | プロダクトとコミュニケーション |
+| Beyond Work | Beyond Work | 仕事の外 |
+| Psikologi | Psychology | 心理学 |
+| HR | HR | HR |
+| Data Science/Analyst | Data Science/Analyst | データサイエンス/アナリスト |
+| Linguistik Terapan & Multilingual | Applied Linguistics & Multilingual | 応用言語学とマルチリンガル |
+| AI Engineer | AI Engineer | AIエンジニア |
+| Developer | Developer | 開発 |
+| Desain & UI/UX | Design & UI/UX | デザインとUI/UX |
+| Literasi & Creative Writing | Literacy & Creative Writing | リテラシーとクリエイティブライティング |
+| Entrepreneurship | Entrepreneurship | 起業 |
+| Audio & Komposisi Musik | Audio & Music Composition | オーディオと作曲 |
+| Ilustrasi & Seni Visual | Illustration & Visual Arts | イラストとビジュアルアート |
+
+Aturan:
+- Hanya nama yang diganti. Slug, URL, urutan, isi halaman, dan struktur 4 kategori tidak diubah.
+- Kalau ada nama berbahasa Indonesia di halaman en atau ja yang tidak ada di tabel, jangan ditebak. Laporkan di akhir.
+- Sengaja TIDAK dilakukan: mengubah halaman /id/, mengubah isi teks halaman, mengubah salam pembuka, About, Contact, 3E, footer, atau easter egg Kanade.
+
+Data:
+- Tidak ada backend dan tidak ada perubahan data. Kalau dev/PLAN.md atau dev/STRUKTUR.md menyebut nama kategori atau skill versi en atau ja, samakan dengan tabel di atas.
+
+Cek manual:
+- Buka HOME di /en/: 4 kategori dan 11 skill tampil dalam bahasa Inggris, tidak ada kata Indonesia seperti Fokus Karier, Produk & Komunikasi, Literasi, atau Linguistik.
+- Buka HOME di /ja/: semuanya tampil dalam bahasa Jepang sesuai tabel, tidak ada nama Indonesia.
+- Buka HOME di /id/: tidak berubah.
+- Klik ke-11 skill di /en/ dan /ja/: judul halaman sesuai tabel, tombol Sebelumnya/Berikutnya berlabel sesuai bahasa halaman, dan tidak ada 404.
+- Jalankan python scripts/check-languages.py: tidak ada error baru.

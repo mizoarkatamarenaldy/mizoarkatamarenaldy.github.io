@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Linguistik Terapan & Multilingual"
+title: "Applied Linguistics & Multilingual"
 permalink: /en/portfolio/linguistics/
 lang: en
 change_lang_text: "Change language"

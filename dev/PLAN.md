@@ -72,6 +72,7 @@ mizoarkatamarenaldy.github.io/
 - [x] Bersihkan teks footer
 - [x] Kembalikan teks Powered by di footer
 - [x] Restruktur kategori Big Eleventh Skills
+- [x] Perbaiki nama kategori dan skill di halaman en dan ja
 
 ## Selesai
 - [x] Halaman pilih bahasa

@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "AI Engineer"
+title: "AIエンジニア"
 permalink: /ja/portfolio/ai-engineer/
 lang: ja
 change_lang_text: "言語を変更"
