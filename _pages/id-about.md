@@ -6,11 +6,11 @@ lang: id
 change_lang_text: "Ganti bahasa"
 ---
 
-Saya **Muhammad Ali Ridho** (a.k.a. **Mizo Arkatama Renaldy**), mahasiswa Psikologi di UIN Sayyid Ali Rahmatullah (UIN SATU) Tulungagung dengan peminatan Psikologi Industri dan Organisasi (PIO). Minat utama saya berada di irisan antara perilaku manusia, data, dan teknologi, terutama pada People Analytics dan Human Resource Information Systems (HRIS).
+Saya **Muhammad Ali Ridho** (a.k.a. **Mizo Arkatama Renaldy**), mahasiswa Psikologi Islam di [UIN Sayyid Ali Rahmatullah (UIN SATU) Tulungagung](https://uinsatu.ac.id){:target="_blank" rel="noopener noreferrer"} dengan peminatan Psikologi Industri dan Organisasi (PIO). Minat utama saya berada di irisan antara perilaku manusia, data, dan teknologi, terutama pada People Analytics dan Human Resource Information Systems (HRIS).
 
 Saat menghadapi masalah, saya terbiasa mencari akar penyebabnya lewat data dan bukti nyata, lalu merancang solusi yang realistis bagi orang yang terlibat. Saya bekerja paling efektif saat punya ruang fokus sendiri dari awal sampai tuntas, namun tetap terbuka pada diskusi dan kolaborasi ketika diperlukan.
 
-Saat ini saya membangun fondasi melalui kuliah Psikologi, pendalaman Human Resources secara mandiri, dan belajar bahasa Jepang dengan target JLPT N2. Ke depan, saya menargetkan berkarier di bidang HR di Jepang sekaligus melanjutkan studi S2 Psikologi di sana.
+Saat ini saya membangun fondasi melalui kuliah Psikologi Islam, pendalaman Human Resources secara mandiri, dan belajar bahasa Jepang dengan target JLPT N2. Ke depan, saya menargetkan berkarier di bidang HR di Jepang sekaligus melanjutkan studi S2 Psikologi di sana.
 
 Seluruh bidang yang saya tekuni terbagi dalam empat kategori, dan masing-masing bidang terhubung langsung ke proyek yang relevan:
 

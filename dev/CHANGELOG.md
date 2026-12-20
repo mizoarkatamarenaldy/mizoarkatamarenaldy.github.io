@@ -10,6 +10,11 @@ Aturan:
 
 ---
 
+## #69 | Revisi prodi Psikologi Islam dan tambah link kampus di halaman About
+- Tanggal: 2026-12-20
+- File: `_pages/en-about.md`, `_pages/id-about.md`, `_pages/ja-about.md`, `dev/CHANGELOG.md`
+- Alasan: Merevisi penyebutan program studi menjadi Psikologi Islam (`Psikologi Islam`, `Islamic Psychology`, dan `イスラム心理学`) serta menambahkan tautan resmi kampus UIN Sayyid Ali Rahmatullah (UIN SATU) Tulungagung (`https://uinsatu.ac.id`) pada halaman About di tiga bahasa (`_pages/id-about.md`, `_pages/en-about.md`, `_pages/ja-about.md`) menggunakan `{:target="_blank" rel="noopener noreferrer"}` mengikuti konvensi link eksternal di repo ini (halaman Developer, Contact, dan Writing). Peminatan PIO/I/O Psychology, target studi S2 Psikologi di Jepang, nama skill dan tautan portofolio kategori, serta `dev/PLAN.md` tidak diubah.
+
 ## #68 | Isi draf profil halaman About dalam tiga bahasa
 - Tanggal: 2026-12-20
 - File: `_pages/en-about.md`, `_pages/id-about.md`, `_pages/ja-about.md`, `dev/CHANGELOG.md`, `dev/PLAN.md`
