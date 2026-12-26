@@ -76,6 +76,7 @@ mizoarkatamarenaldy.github.io/
 - [x] Perbarui halaman Contact (6 jalur kontak aktif dan ikon monokrom)
 - [x] Isi teks perkenalan Mizo di halaman HOME (id, en, ja)
 - [x] Perbarui salam pembuka di halaman HOME (id, en, ja)
+- [x] Rapikan struktur halaman skill dan breadcrumb
 
 ## Selesai
 - [x] Halaman pilih bahasa

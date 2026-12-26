@@ -612,3 +612,33 @@ Cek manual:
 - Buka HOME di /id/: tidak berubah.
 - Klik ke-11 skill di /en/ dan /ja/: judul halaman sesuai tabel, tombol Sebelumnya/Berikutnya berlabel sesuai bahasa halaman, dan tidak ada 404.
 - Jalankan python scripts/check-languages.py: tidak ada error baru.
+
+## Rapikan struktur halaman skill dan breadcrumb
+
+Tujuan: semua halaman skill punya susunan yang sama, dan navigasi ke HOME lebih jelas lewat breadcrumb.
+
+Tempat dan tampilan:
+- Semua halaman skill (11 skill, termasuk Developer) di id, en, dan ja memakai urutan: breadcrumb, judul, penjelasan skill, garis pemisah, daftar proyek atau link (kalau ada), Previous/Next.
+- Breadcrumb ada di atas judul dengan format "HOME / Kategori / Skill".
+- Penjelasan skill berupa placeholder [TEKS DARI MIZO].
+- Daftar proyek atau link memakai gaya daftar halaman Developer: nama, satu baris keterangan, lalu link.
+- Di halaman Literasi & Creative Writing, dua tombol Medium dan Substack diganti dengan gaya daftar tersebut.
+- Sub-halaman lain yang sekarang punya tombol Back to HOME memakai breadcrumb "HOME / Nama halaman".
+
+Aturan:
+- Hanya "HOME" di breadcrumb yang berupa link, menuju HOME sesuai bahasa halaman.
+- Nama kategori dan halaman mengikuti bahasa halaman.
+- Tombol Back to HOME dihapus dari sub-halaman yang sudah memakai breadcrumb.
+- Previous/Next tetap di bawah dan urutannya tidak berubah.
+- Keterangan proyek atau link yang belum ada diisi [TEKS DARI MIZO].
+- Teks yang sudah ditulis pemilik tidak diubah.
+- Easter egg Kanade dan halaman 404 tidak diubah.
+
+Data:
+- Tidak ada perubahan struktur data, sinkron Drive, ekspor, atau impor.
+
+Cek manual:
+- Buka halaman Developer: penjelasan skill muncul di bawah judul, sebelum daftar repo.
+- Buka Literasi & Creative Writing: Medium dan Substack tampil sebagai daftar berketerangan.
+- Klik HOME di breadcrumb pada halaman ja: menuju HOME bahasa Jepang.
+- Buka di layar HP: breadcrumb turun baris dengan rapi, tanpa geser ke samping.

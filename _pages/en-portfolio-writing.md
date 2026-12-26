@@ -8,7 +8,17 @@ change_lang_text: "Change language"
 
 [TEKS DARI MIZO]
 
-<ul class="home-links">
-<li><a class="home-btn" href="https://mizoarkatamarenaldy.medium.com/" target="_blank" rel="noopener noreferrer">Medium</a></li>
-<li><a class="home-btn" href="https://substack.com/@mizoarkatamarenaldy" target="_blank" rel="noopener noreferrer">Substack</a></li>
+<hr class="skill-divider">
+
+<ul class="skill-list">
+  <li class="skill-item">
+    <h2 class="skill-item-name">Medium</h2>
+    <p class="skill-item-desc">[TEKS DARI MIZO]</p>
+    <a href="https://mizoarkatamarenaldy.medium.com/" class="skill-item-link" target="_blank" rel="noopener noreferrer">Open on Medium</a>
+  </li>
+  <li class="skill-item">
+    <h2 class="skill-item-name">Substack</h2>
+    <p class="skill-item-desc">[TEKS DARI MIZO]</p>
+    <a href="https://substack.com/@mizoarkatamarenaldy" class="skill-item-link" target="_blank" rel="noopener noreferrer">Open on Substack</a>
+  </li>
 </ul>

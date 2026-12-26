@@ -539,6 +539,189 @@ html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__
   outline: 2px solid var(--sumi-text) !important;
   outline-offset: 2px !important;
 }
+
+/* Breadcrumb Sumi & Washi */
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb {
+  margin: 0 0 1rem 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.5rem;
+  row-gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: 13px;
+  line-height: 22px;
+  font-weight: 400;
+  color: var(--sumi-text-secondary);
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__item,
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__sep {
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: inherit;
+  color: var(--sumi-text-secondary);
+  min-width: 0;
+  max-width: 100%;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__sep {
+  flex-shrink: 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__text,
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__current {
+  display: inline;
+  color: var(--sumi-text-secondary);
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__link,
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__link:visited,
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__link:hover {
+  display: inline-block;
+  color: var(--sumi-text) !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid var(--sumi-text) !important;
+  padding-bottom: 2px;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: inherit;
+}
+@media (hover: hover) {
+  html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__link:hover {
+    color: var(--sumi-accent) !important;
+    border-bottom-color: var(--sumi-accent) !important;
+    text-decoration: none !important;
+  }
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__link:focus {
+  outline: none;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__link:active,
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__link:focus-visible {
+  color: var(--sumi-accent) !important;
+  border-bottom-color: var(--sumi-accent) !important;
+  text-decoration: none !important;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .sumi-breadcrumb__link:focus-visible {
+  outline: 2px solid var(--sumi-text) !important;
+  outline-offset: 2px !important;
+}
+
+/* Garis pemisah & daftar proyek/link halaman skill */
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content hr.skill-divider {
+  display: block;
+  margin: 2rem 0;
+  padding: 0;
+  border: 0;
+  border-top: 1px solid var(--sumi-divider);
+  background: none;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content hr.skill-divider:has(+ .skill-list) {
+  margin-bottom: 0;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .skill-list {
+  list-style: none;
+  margin: 2rem 0 2.5rem 0;
+  padding: 0;
+  width: 100%;
+  box-sizing: border-box;
+  border-top: 1px solid var(--sumi-divider);
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content hr.skill-divider + .skill-list {
+  margin-top: 0;
+  border-top: none;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .skill-item {
+  margin: 0;
+  padding: 2rem 0;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  border: none;
+  border-bottom: 1px solid var(--sumi-divider);
+  background: none;
+  color: var(--sumi-text);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  box-sizing: border-box;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .skill-item h2.skill-item-name {
+  margin: 0;
+  padding: 0;
+  border: none;
+  font-family: "Noto Serif", "Noto Serif JP", Georgia, serif;
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: 400;
+  color: var(--sumi-text);
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .skill-item p.skill-item-desc {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 26px;
+  font-weight: 400;
+  color: var(--sumi-text-secondary);
+  overflow-wrap: break-word;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .skill-item a.skill-item-link,
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .skill-item a.skill-item-link:visited,
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .skill-item a.skill-item-link:hover {
+  display: inline-block;
+  margin-top: 0.25rem;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 26px;
+  font-weight: 400;
+  color: var(--sumi-text) !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid var(--sumi-text) !important;
+  padding-bottom: 2px;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+@media (hover: hover) {
+  html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .skill-item a.skill-item-link:hover {
+    color: var(--sumi-accent) !important;
+    border-bottom-color: var(--sumi-accent) !important;
+    text-decoration: none !important;
+  }
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .skill-item a.skill-item-link:focus {
+  outline: none;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .skill-item a.skill-item-link:active,
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .skill-item a.skill-item-link:focus-visible {
+  color: var(--sumi-accent) !important;
+  border-bottom-color: var(--sumi-accent) !important;
+  text-decoration: none !important;
+}
+html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page__content .skill-item a.skill-item-link:focus-visible {
+  outline: 2px solid var(--sumi-text) !important;
+  outline-offset: 2px !important;
+}
 </style>
 
 <!-- end custom head snippets -->

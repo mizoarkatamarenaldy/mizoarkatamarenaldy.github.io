@@ -1,0 +1,57 @@
+{% assign url_parts = page.url | split: '/' %}
+{% assign current_lang = page.lang %}
+{% unless current_lang %}
+  {% if url_parts[1] == 'id' or url_parts[1] == 'en' or url_parts[1] == 'ja' %}
+    {% assign current_lang = url_parts[1] %}
+  {% endif %}
+{% endunless %}
+
+{% assign is_subpage = false %}
+{% if page.url contains '/3e/' or page.url contains '/about/' or page.url contains '/contact/' or page.url contains '/portfolio/' %}
+  {% assign is_subpage = true %}
+{% endif %}
+
+{% if is_subpage and current_lang %}
+  {% assign category_name = nil %}
+  {% if url_parts[2] == 'portfolio' %}
+    {% assign skill_slug = url_parts[3] %}
+    {% case skill_slug %}
+      {% when 'psychology', 'hr', 'data', 'linguistics' %}
+        {% case current_lang %}
+          {% when 'id' %}{% assign category_name = 'Fokus Karier' %}
+          {% when 'en' %}{% assign category_name = 'Career Focus' %}
+          {% when 'ja' %}{% assign category_name = 'キャリアの軸' %}
+        {% endcase %}
+      {% when 'ai-engineer', 'developer' %}
+        {% case current_lang %}
+          {% when 'id' %}{% assign category_name = 'Teknologi' %}
+          {% when 'en' %}{% assign category_name = 'Technology' %}
+          {% when 'ja' %}{% assign category_name = 'テクノロジー' %}
+        {% endcase %}
+      {% when 'design', 'writing', 'entrepreneurship' %}
+        {% case current_lang %}
+          {% when 'id' %}{% assign category_name = 'Produk & Komunikasi' %}
+          {% when 'en' %}{% assign category_name = 'Product & Communication' %}
+          {% when 'ja' %}{% assign category_name = 'プロダクトとコミュニケーション' %}
+        {% endcase %}
+      {% when 'music', 'illustration' %}
+        {% case current_lang %}
+          {% when 'id' %}{% assign category_name = 'Beyond Work' %}
+          {% when 'en' %}{% assign category_name = 'Beyond Work' %}
+          {% when 'ja' %}{% assign category_name = '仕事の外' %}
+        {% endcase %}
+    {% endcase %}
+  {% endif %}
+
+  <nav class="sumi-breadcrumb" aria-label="Breadcrumb">
+    <ol class="sumi-breadcrumb__list">
+      <li class="sumi-breadcrumb__item"><a class="sumi-breadcrumb__link" href="{{ '/' | append: current_lang | append: '/main/' | relative_url }}">HOME</a></li>
+      {% if category_name %}
+      <li class="sumi-breadcrumb__sep" aria-hidden="true">/</li>
+      <li class="sumi-breadcrumb__item"><span class="sumi-breadcrumb__text">{{ category_name | escape }}</span></li>
+      {% endif %}
+      <li class="sumi-breadcrumb__sep" aria-hidden="true">/</li>
+      <li class="sumi-breadcrumb__item" aria-current="page"><span class="sumi-breadcrumb__current">{{ page.title | escape }}</span></li>
+    </ol>
+  </nav>
+{% endif %}
