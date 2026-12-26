@@ -77,6 +77,7 @@ mizoarkatamarenaldy.github.io/
 - [x] Isi teks perkenalan Mizo di halaman HOME (id, en, ja)
 - [x] Perbarui salam pembuka di halaman HOME (id, en, ja)
 - [x] Rapikan struktur halaman skill dan breadcrumb
+- [x] Kecilkan jarak header ke konten
 
 ## Selesai
 - [x] Halaman pilih bahasa

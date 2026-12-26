@@ -329,23 +329,34 @@ html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main * {
   animation: none !important;
   -webkit-animation: none !important;
 }
+html body.layout--single #main {
+  padding-top: 32px !important;
+}
+@media (min-width: 1024px) {
+  html body.layout--single #main {
+    padding-top: 48px !important;
+  }
+}
+html body.layout--single #main .page__inner-wrap {
+  margin-top: 0 !important;
+}
 html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main {
   width: 100% !important;
   max-width: 80rem !important;
   margin-left: auto !important;
   margin-right: auto !important;
-  padding: 3rem 1rem !important;
+  padding: 32px 1rem 3rem !important;
   box-sizing: border-box !important;
   float: none !important;
 }
 @media (min-width: 768px) {
   html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main {
-    padding: 3rem 2rem !important;
+    padding: 32px 2rem 3rem !important;
   }
 }
 @media (min-width: 1024px) {
   html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main {
-    padding: 6rem 2rem !important;
+    padding: 48px 2rem 6rem !important;
   }
 }
 html:is([lang="id"], [lang="en"], [lang="ja"]) body.layout--single #main .page {

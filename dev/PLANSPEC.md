@@ -642,3 +642,25 @@ Cek manual:
 - Buka Literasi & Creative Writing: Medium dan Substack tampil sebagai daftar berketerangan.
 - Klik HOME di breadcrumb pada halaman ja: menuju HOME bahasa Jepang.
 - Buka di layar HP: breadcrumb turun baris dengan rapi, tanpa geser ke samping.
+
+## Kecilkan jarak header ke konten
+
+Tujuan: jarak kosong antara header dan konten terlalu jauh, sehingga isi halaman baru terlihat di bagian tengah atas layar.
+
+Tempat dan tampilan:
+- Semua halaman yang punya header, termasuk HOME, halaman skill, 3E, About, dan Contact, di id, en, dan ja.
+- Jarak dari garis bawah header ke teks pertama menjadi sekitar 48px di desktop dan 32px di HP.
+
+Aturan:
+- Cari sumber jaraknya dulu (margin atau padding), lalu perbaiki di sumbernya. Jangan menimpa dengan margin negatif.
+- Jarak sama di semua halaman.
+- Jarak antar elemen lain, ukuran font, warna, dan tinggi header tidak diubah.
+- Izin dari pemilik: kalau dev/DESIGN.md menetapkan nilai jarak ini, perbarui nilainya di dev/DESIGN.md sesuai spek ini.
+
+Data:
+- Tidak ada perubahan struktur data, sinkron Drive, ekspor, atau impor.
+
+Cek manual:
+- Buka HOME, Psikologi, About, dan Contact di desktop: konten mulai dekat di bawah header dengan jarak yang sama.
+- Di HOME, teks sambutan dan judul "Fokus Karier" tetap mulai sejajar.
+- Buka di layar HP: konten tidak menempel atau tertutup header.

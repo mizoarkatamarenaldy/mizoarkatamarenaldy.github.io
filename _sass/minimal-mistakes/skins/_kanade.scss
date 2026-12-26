@@ -180,20 +180,20 @@ html body.layout--home-sumi #main.sumi-home {
   max-width: 80rem;
   margin-left: auto;
   margin-right: auto;
-  padding: 3rem 1rem;
+  padding: 32px 1rem 3rem;
   box-sizing: border-box;
   float: none;
 }
 
 @media (min-width: 768px) {
   html body.layout--home-sumi #main.sumi-home {
-    padding: 3rem 2rem;
+    padding: 32px 2rem 3rem;
   }
 }
 
 @media (min-width: 1024px) {
   html body.layout--home-sumi #main.sumi-home {
-    padding: 6rem 2rem;
+    padding: 48px 2rem 6rem;
   }
 }
 
